@@ -1,3 +1,4 @@
+#WEB LINK https://blog-platform-pearl-ten.vercel.app/
 # YK Blogs — Full-Stack Editorial Blogging Platform
 
 **YK Blogs** is a full-stack, responsive blogging platform built with **React**, **TypeScript**, **Tailwind CSS**, **Express.js**, **JWT + bcrypt** authentication, and **MySQL** (`mysql2`) with an automatic built-in SQLite fallback for instant local or preview execution when no MySQL host is configured.
