@@ -1,0 +1,6 @@
+{
+  "name": "YK Blogs",
+  "description": "Share Your Ideas with the World — a modern full-stack editorial blogging platform with comments, categories, personal writer dashboards, and admin moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
